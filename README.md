@@ -7,33 +7,45 @@ Official page for the Dupli-Gone Android app. Download the latest version and vi
 
 ### About Dupli-Gone
 
-Is your phone's storage always full? Dupli-Gone is a simple, powerful, and private cleanup utility for your media library.
+Is your device's storage always full? Reclaim precious space with **Dupli-Gone**, the simple, powerful, and private cleaner for your media library.
 
-It's a duplicate file finder that scans your phone for both exact duplicates and visually similar photos and videos. It then groups them together, making it easy to review and delete unwanted files to free up valuable space on your device.
+Dupli-Gone is a duplicate file finder that scans your device for both exact duplicates and visually similar photos and videos. It groups them together, making it easy to review and delete unwanted files to free up space.
 
 ---
 
 ### ✨ Key Features
 
-*   **PRIVACY FIRST: ALL SCANS ARE OFFLINE**
-    *   All processing of your photos and videos happens directly on your device. Your files are never uploaded to any server and remain completely private.
+*   **✅ PRIVACY FIRST: ALL SCANS ARE OFFLINE**
+    *   I designed Dupli-Gone with your privacy as a top priority. All processing happens directly on your device. Nothing is ever uploaded to any server. Your files remain completely private and on your device.
 
-*   **DUAL SCAN MODES FOR A DEEPER CLEAN**
-    *   **Find Duplicates:** A fast scan to find and remove identical files.
-    *   **Find Similar:** A powerful scan to catch visually similar photos (like burst shots or multiple takes of the same scene).
+*   **✅ DUAL SCAN MODES**
+    *   **Find Duplicates:** Uses industrial-strength **MD5 hashing** to ensure 100% accuracy when finding identical files.
+    *   **Find Similar:** Uses advanced **DCT pHash algorithms** to catch visually similar media (like burst shots, multiple takes of the same scene, or old edits) even if formats differ.
 
-*   **SMART GROUPING & SELECTION**
-    *   Results are presented in easy-to-review groups. To protect your best shots, the app automatically marks the "Original" file to keep based on a combination of the oldest date and the highest resolution.
+*   **✅ HEAVY DUTY PERFORMANCE**
+    *   Optimized to handle massive libraries (10,000+ files). The engine automatically adjusts thread usage based on your device's RAM to ensure stability and prevent crashes during deep scans.
 
-*   **FULL CONTROL**
-    *   Easily select or deselect entire groups or individual files for deletion. The intuitive interface makes the cleanup process fast and simple.
+*   **✅ MASSIVE FORMAT SUPPORT**
+    *   🖼️ **Images:** JPG, PNG, WEBP, BMP, GIF, HEIF.
+    *   🎥 **Videos:** MP4, MKV, WebM, AVI, FLV, MOV, TS.
+    *   🎞️ **Advanced Codecs:** Supports H.264, H.265 (HEVC), VP9, Xvid, and AV1.
+    *   *Note: Playback of high-end codecs (10-bit/12-bit) depends on your device's hardware capabilities.*
 
-### 💎 Premium Features (Free & Pro)
+*   **✅ SMART GROUPING & SELECTION**
+    *   Results are presented in easy-to-review groups. To protect your best shots, the app automatically marks the "Original" file to keep based on the oldest date and highest resolution. This leaves you to simply review and delete the rest.
 
-*   **Scan Specific Folders:** Target cleanup to chosen folders for a quick, focused scan.
-*   **Ignore Lists:** Permanently exclude specific groups or entire folders from future scans.
+*   **✅ EASY REVIEW & CLEANING**
+    *   Full control to select/deselect groups or individual files. Includes a built-in media player to preview any photo or video in full screen before deletion.
 
-You can access these features by watching a short ad for a temporary unlock, or upgrade to **Dupli-Gone Pro** for permanent access and an ad-free experience.
+*   **✅ ACCESSIBILITY**
+    *   Built with full support for screen readers and accessibility tools (TalkBack).
+
+---
+
+### 💎 Access Premium Features (Free & Pro)
+
+*   **🔓 Try for Free:** Watch a short ad to temporarily unlock Pro features ("Scan Specific Folders", "Ignore Folders", and "Ignore Groups") for 30 minutes. (Access remains even if you go offline).
+*   **👑 Upgrade to Pro:** For permanent access and an ad-free experience, upgrade with a simple one-time purchase.
 
 ---
 
