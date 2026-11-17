@@ -1,7 +1,11 @@
-# Dupli-Gone
-Official page for the Dupli-Gone Android app. Download the latest version and view the privacy policy.  
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/1da4ff1f-c919-4c35-8f05-b09842372621" alt="Dupli-Gone Logo" width="96" height="96" />
+  <h1>Dupli-Gone</h1>
 
-<img width="512" height="512" alt="logo" src="https://github.com/user-attachments/assets/1da4ff1f-c919-4c35-8f05-b09842372621" />
+  <a href="https://play.google.com/store/apps/details?id=com.sphereforge.dupligone">
+    <img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200"/>
+  </a>
+</div>
 
 ---
 
@@ -49,6 +53,9 @@ Dupli-Gone is a duplicate file finder that scans your device for both exact dupl
 
 ---
 
-### 🐛 Bug Reports & Feedback
-
-If you encounter any bugs or have suggestions for new features, please feel free to **[open an issue](https://github.com/SphereForge/Dupli-Gone/issues)**.
+## 🔗 Links & Support
+* 🌐 **[Official Website](https://scuttlepod.com/)**
+* 📱 **[Download on Google Play](https://play.google.com/store/apps/details?id=com.sphereforge.dupligone)**
+* 📦 **[Releases](https://github.com/SphereForge/Dupli-Gone/releases)**
+* 🐞 **[Report a Bug or Suggest a Feature](https://github.com/SphereForge/Dupli-Gone/issues)**
+* 📄 **[Privacy Policy](https://github.com/SphereForge/Dupli-Gone/blob/main/privacy-policy.md)**
